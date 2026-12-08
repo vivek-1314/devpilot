@@ -144,23 +144,12 @@ export default function NavBar({
           {/* wordmark */}
           <a
             href="#"
-            aria-label="DevPilot home"
+            aria-label="Sentinel home"
             className="intro-font-1 group relative z-[1000] flex items-baseline text-2xl font-normal leading-none"
           >
-            <span className="flex text-white/60 transition-colors duration-300 group-hover:text-white/90">
-              {["D", "e", "v"].map((c, i) => letter(c, i, 100))}
+            <span className="flex text-white transition-colors duration-300 group-hover:text-white/90">
+              Sentinel
             </span>
-            <span className="flex text-white">
-              {["P", "i", "l", "o", "t"].map((c, i) => letter(c, i, 300))}
-            </span>
-            <span
-              aria-hidden
-              className={[
-                "ml-1 h-1.5 w-1.5 self-center rounded-full bg-[#FF4D1C]",
-                "shadow-[0_0_10px_2px_rgba(255,77,28,0.85)] transition-opacity delay-700 duration-700",
-                mounted ? "opacity-100" : "opacity-0",
-              ].join(" ")}
-            />
           </a>
 
           {/* desktop links */}

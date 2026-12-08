@@ -4,7 +4,7 @@ import Shell from "./_components/Shell";
 import "../dashboard/dashboard.css";
 
 export const metadata: Metadata = {
-  title: "Dashboard · DevPilot",
+  title: "Dashboard · Sentinel",
 };
 
 export default function DashboardLayout({ children }: { children: ReactNode }) {

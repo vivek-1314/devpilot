@@ -178,7 +178,7 @@ export default function Problem() {
                         <p
                             {...enter(150, "mt-5 max-w-sm text-sm leading-6 text-white/60")}
                         >
-                            Merge these four the way a busy reviewer would. Then switch DevPilot on.
+                            Merge these four the way a busy reviewer would. Then switch Sentinel on.
                         </p>
 
                         <div {...enter(300, "mt-8")}>
@@ -200,7 +200,7 @@ export default function Problem() {
                                 {(
                                     [
                                         ["manual", "By hand"],
-                                        ["pilot", "With DevPilot"],
+                                        ["pilot", "With Sentinel"],
                                     ] as const
                                 ).map(([m, label]) => (
                                     <button
@@ -233,7 +233,7 @@ export default function Problem() {
                                         onClick={() => switchMode("pilot")}
                                         className="bg-[#FF4D1C] px-4 py-2.5 font-mono text-xs text-white shadow-[0_0_28px_rgba(255,77,28,0.35)] transition-shadow duration-300 hover:shadow-[0_0_40px_rgba(255,77,28,0.6)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
                                     >
-                                        Replay with DevPilot
+                                        Replay with Sentinel
                                     </button>
                                 )}
                                 {count > 0 && (

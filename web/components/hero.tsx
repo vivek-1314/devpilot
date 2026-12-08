@@ -79,17 +79,17 @@ export default function Hero() {
           </h1>
 
           <p className="mt-6 max-w-md text-base leading-7 text-white/60">
-            DevPilot reads your GitHub repositories and reports on code quality and security in
+            Sentinel reads your GitHub repositories and reports on code quality and security in
             each pull request. Nothing from your repository runs outside a sandbox.
           </p>
 
           <div className="mt-10 flex flex-wrap items-center gap-3">
             <button
-                type="button"
-                onClick={connectGitHub}
-                className="inline-flex items-center rounded-md bg-[#FF4D1C] px-5 py-3 text-sm font-medium text-white transition-colors duration-300 hover:bg-[#ff6238] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
-                >
-                Connect GitHub
+              type="button"
+              onClick={connectGitHub}
+              className="inline-flex items-center rounded-md bg-[#FF4D1C] px-5 py-3 text-sm font-medium text-white transition-colors duration-300 hover:bg-[#ff6238] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+            >
+              Connect GitHub
             </button>
             <a
               href="#how-it-works"

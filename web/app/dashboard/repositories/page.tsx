@@ -113,7 +113,7 @@ export default function RepositoriesPage() {
       <Reveal>
         <PageHeader
           title="Repositories"
-          desc="The repositories DevPilot can read, and how far along their analysis is."
+          desc="The repositories Sentinel can read, and how far along their analysis is."
           action={
             connected ? (
               <Btn variant={adding ? "ghost" : "primary"} onClick={() => setAdding((a) => !a)} aria-expanded={adding}>
@@ -129,7 +129,7 @@ export default function RepositoriesPage() {
         <div className="min-h-0 overflow-hidden">
           <Card className="space-y-4 p-5">
             <p className="text-sm text-white/55">
-              DevPilot can only read the repositories you share with it on GitHub. Pick more there, press Save, and you will
+              Sentinel can only read the repositories you share with it on GitHub. Pick more there, press Save, and you will
               come back here with the new list.
             </p>
             <div className="flex flex-wrap gap-2">
@@ -156,11 +156,11 @@ export default function RepositoriesPage() {
             <Empty>Loading repositories…</Empty>
           ) : !connected ? (
             <div className="space-y-4 p-5">
-              <p className="text-sm text-white/55">GitHub is not connected yet. Choose which repositories DevPilot may read.</p>
+              <p className="text-sm text-white/55">GitHub is not connected yet. Choose which repositories Sentinel may read.</p>
               <Btn onClick={() => window.location.assign("/api/github/install")}>Connect GitHub</Btn>
             </div>
           ) : repos.length === 0 ? (
-            <Empty>No repositories were shared with DevPilot. Use “Add repository” to pick some on GitHub.</Empty>
+            <Empty>No repositories were shared with Sentinel. Use “Add repository” to pick some on GitHub.</Empty>
           ) : (
             <ul className="divide-y divide-white/[0.06]">
               {repos.map((r) => {

@@ -1,0 +1,5 @@
+supabase
+httpx
+PyJWT[crypto]
+PyYAML
+python-dotenv

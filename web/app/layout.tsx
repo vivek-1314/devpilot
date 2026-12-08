@@ -13,9 +13,9 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "DevPilot — Repository intelligence for pull requests",
+  title: "Sentinel — Repository intelligence for pull requests",
   description:
-    "DevPilot connects to your GitHub repositories, maps the codebase, scans for quality and secret issues, and runs pre-flight checks on pull requests.",
+    "Sentinel connects to your GitHub repositories, maps the codebase, scans for quality and secret issues, and runs pre-flight checks on pull requests.",
 };
 
 export const viewport: Viewport = {

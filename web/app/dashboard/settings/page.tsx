@@ -123,7 +123,7 @@ function NotConnected() {
     <Card className="max-w-xl space-y-4 p-5">
       <div>
         <p className="text-sm">GitHub is not connected yet</p>
-        <p className="mt-1 text-xs text-white/40">Choose which repositories DevPilot may read. This takes about a minute.</p>
+        <p className="mt-1 text-xs text-white/40">Choose which repositories Sentinel may read. This takes about a minute.</p>
       </div>
       <Btn onClick={() => window.location.assign("/api/github/install")}>Connect GitHub</Btn>
     </Card>
@@ -224,7 +224,7 @@ function GitHub({
 
   async function disconnect() {
     const ok = window.confirm(
-      "Disconnect GitHub? DevPilot will lose access to your repositories and its saved results for them will be deleted."
+      "Disconnect GitHub? Sentinel will lose access to your repositories and its saved results for them will be deleted."
     );
     if (!ok) return;
     setBusy(true);
@@ -245,7 +245,7 @@ function GitHub({
           <div className="min-w-0">
             <p className="truncate text-sm">Signed in as {profile?.username ?? "GitHub user"}</p>
             <p className="mt-0.5 text-xs text-white/40">
-              DevPilot GitHub App is installed on {installations.map((i) => i.account_login).join(", ")}
+              Sentinel GitHub App is installed on {installations.map((i) => i.account_login).join(", ")}
             </p>
           </div>
           <Badge tone="plasma">Connected</Badge>
@@ -273,10 +273,10 @@ function GitHub({
           </p>
         </div>
         <p className="mt-1 text-xs text-white/40">
-          GitHub decides which repositories DevPilot can read. These switches choose which of them DevPilot indexes and scans. Your plan allows {limit}.
+          GitHub decides which repositories Sentinel can read. These switches choose which of them Sentinel indexes and scans. Your plan allows {limit}.
         </p>
         {repos.length === 0 ? (
-          <p className="py-6 text-sm text-white/40">No repositories were shared with DevPilot.</p>
+          <p className="py-6 text-sm text-white/40">No repositories were shared with Sentinel.</p>
         ) : (
           <ul className="divide-y divide-white/[0.06]">
             {repos.map((r) => (

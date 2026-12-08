@@ -35,7 +35,7 @@ export default function Footer() {
 
                     <div className="lg:justify-self-end">
                         <p className="max-w-sm text-base leading-7 text-white/60">
-                            Sign in with GitHub and point DevPilot at a repository. Nothing changes until you say so.
+                            Sign in with GitHub and point Sentinel at a repository. Nothing changes until you say so.
                         </p>
                         <a
                             href="#start"
@@ -50,11 +50,10 @@ export default function Footer() {
                 <div className="flex flex-col gap-6 border-t border-white/10 py-6 text-sm sm:flex-row sm:items-center sm:justify-between">
                     <a
                         href="#"
-                        aria-label="DevPilot, back to top"
+                        aria-label="Sentinel, back to top"
                         className="intro-font-1 text-xl font-normal leading-none focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#4F7BFF]"
                     >
-                        <span className="text-white/60">Dev</span>
-                        <span className="text-white">Pilot</span>
+                        <span className="text-white">Sentinel</span>
                     </a>
 
                     <nav aria-label="Footer">
@@ -72,7 +71,7 @@ export default function Footer() {
                         </ul>
                     </nav>
 
-                    <span className="text-white/40">© {year ?? ""} DevPilot</span>
+                    <span className="text-white/40">© {year ?? ""} Sentinel</span>
                 </div>
             </div>
         </footer>

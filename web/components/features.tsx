@@ -86,7 +86,7 @@ const TIERS: Tier[] = [
   {
     name: "Paid",
     headline: "Watch every PR",
-    blurb: "DevPilot follows each pull request and CI run as it happens.",
+    blurb: "Sentinel follows each pull request and CI run as it happens.",
     features: [
       {
         id: "monitor",
@@ -143,7 +143,7 @@ const TIERS: Tier[] = [
       {
         id: "analysis",
         title: "Failed-PR analysis",
-        desc: "DevPilot reads the logs and the diff and explains the likely cause.",
+        desc: "Sentinel reads the logs and the diff and explains the likely cause.",
         label: "#220 failed",
         lines: [
           { t: "failed     tests / test_tokens", tone: "ember" },
@@ -178,7 +178,7 @@ const TIERS: Tier[] = [
       {
         id: "pr",
         title: "PR creation with your approval",
-        desc: "DevPilot opens the pull request only after you approve it. You stay the reviewer.",
+        desc: "Sentinel opens the pull request only after you approve it. You stay the reviewer.",
         label: "Proposed pull request",
         lines: [
           { t: "branch     fix/token-none", tone: "norm" },
@@ -296,8 +296,7 @@ export default function Features() {
             From first scan to a verified fix
           </h2>
           <p className="mt-4 text-base leading-7 text-white/60">
-            Start free, add PR monitoring when you need it, and let DevPilot
-            propose fixes when you are ready.
+            Start free, add PR monitoring when you need it, and let Sentinel
           </p>
         </div>
 

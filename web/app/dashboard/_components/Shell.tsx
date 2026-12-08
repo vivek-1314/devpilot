@@ -85,11 +85,10 @@ export default function Shell({ children }: { children: ReactNode }) {
       >
         <Link
           href="/"
-          aria-label="DevPilot, back to the website"
+          aria-label="Sentinel, back to the website"
           className="intro-font-1 flex h-14 items-center px-6 text-xl leading-none"
         >
-          <span className="text-white/60">Dev</span>
-          <span>Pilot</span>
+          <span>Sentinel</span>
           <span aria-hidden className="ml-1.5 h-1.5 w-1.5 rounded-full bg-[#FF4D1C] shadow-[0_0_10px_2px_rgba(255,77,28,0.8)]" />
         </Link>
 

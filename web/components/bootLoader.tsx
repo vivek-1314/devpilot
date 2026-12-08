@@ -143,7 +143,7 @@ export default function BootLoader({
     if (phase === "ready") id = window.setTimeout(() => setPhase("exit"), 750);
     if (phase === "exit")
       id = window.setTimeout(() => {
-        markSeen(storageKey); 
+        markSeen(storageKey);
         setPhase("gone");
         onCompleteRef.current?.();
       }, 1000);
@@ -245,7 +245,7 @@ export default function BootLoader({
     <div
       role="status"
       aria-live="polite"
-      aria-label="Loading DevPilot"
+      aria-label="Loading Sentinel"
       className={[
         "fixed inset-0 z-[9999] bg-[#050506] text-white",
         "transition-transform duration-[900ms] ease-[cubic-bezier(0.76,0,0.24,1)]",
@@ -257,8 +257,7 @@ export default function BootLoader({
 
       {/* wordmark */}
       <div className={["absolute left-6 top-6 flex items-baseline gap-2 leading-none sm:left-10 sm:top-8", fadeIn("delay-300")].join(" ")}>
-        <span className="font-serif text-2xl font-light italic text-white/60">Dev</span>
-        <span className="text-base font-semibold tracking-[0.2em]">PILOT</span>
+        <span className="text-2xl font-semibold tracking-[0.05em] text-white/90">Sentinel</span>
       </div>
 
       {/* ghost percent */}
